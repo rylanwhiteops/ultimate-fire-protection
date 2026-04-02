@@ -51,7 +51,7 @@ function AnimatedNumber({ value, suffix, isDecimal, started }: {
 
 export default function StatsBar() {
   const ref = useRef<HTMLDivElement>(null)
-  const inView = useInView(ref, { once: true, margin: '-100px' })
+  const inView = useInView(ref, { once: true, amount: 0.5 })
 
   return (
     <section

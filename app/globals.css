@@ -250,6 +250,12 @@
   display: none;
 }
 
+/* Hide Horizon Hero's built-in UI — we use our own overlays */
+.scroll-sections   { display: none !important; }
+.side-menu         { display: none !important; }
+.scroll-progress   { display: none !important; }
+.hero-content      { display: none !important; }
+
 .footer-nav-link:hover {
   color: #D4A017 !important;
 }
